@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<oor:component-data xmlns:oor="http://openoffice.org/2001/registry"
+                    xmlns:xs="http://www.w3.org/2001/XMLSchema"
+                    oor:name="Addons" oor:package="org.openoffice.Office">
+  <node oor:name="AddonUI">
+    <node oor:name="OfficeMenuBar">
+      <node oor:name="com.workbuddy.hovertranslate.menu" oor:op="replace">
+        <prop oor:name="Title" oor:type="xs:string">
+          <value xml:lang="en">Hover Translate</value>
+          <value xml:lang="zh-CN">悬停翻译</value>
+        </prop>
+        <prop oor:name="Context" oor:type="xs:string">
+          <value>com.sun.star.text.TextDocument,com.sun.star.text.WebDocument,com.sun.star.sheet.SpreadsheetDocument,com.sun.star.presentation.PresentationDocument,com.sun.star.drawing.DrawingDocument</value>
+        </prop>
+        <node oor:name="Submenu">
+          <node oor:name="10_translate" oor:op="replace">
+            <prop oor:name="URL" oor:type="xs:string">
+              <value>vnd.workbuddy.hovertranslate:translate_selection</value>
+            </prop>
+            <prop oor:name="Title" oor:type="xs:string">
+              <value xml:lang="en">Translate Selection (~T)</value>
+              <value xml:lang="zh-CN">翻译选中文字(~T)</value>
+            </prop>
+          </node>
+          <node oor:name="20_auto" oor:op="replace">
+            <prop oor:name="URL" oor:type="xs:string">
+              <value>vnd.workbuddy.hovertranslate:toggle_auto</value>
+            </prop>
+            <prop oor:name="Title" oor:type="xs:string">
+              <value xml:lang="en">Auto Translate Selection (~A)</value>
+              <value xml:lang="zh-CN">自动翻译选区（划词即译）(~A)</value>
+            </prop>
+            <prop oor:name="AutoCheck" oor:type="xs:boolean">
+              <value>true</value>
+            </prop>
+          </node>
+          <node oor:name="30_document" oor:op="replace">
+            <prop oor:name="URL" oor:type="xs:string">
+              <value>vnd.workbuddy.hovertranslate:translate_document</value>
+            </prop>
+            <prop oor:name="Title" oor:type="xs:string">
+              <value xml:lang="en">Bilingual Whole Document (~F)</value>
+              <value xml:lang="zh-CN">全文双语对照(~F)</value>
+            </prop>
+          </node>
+          <node oor:name="40_stop" oor:op="replace">
+            <prop oor:name="URL" oor:type="xs:string">
+              <value>vnd.workbuddy.hovertranslate:stop_job</value>
+            </prop>
+            <prop oor:name="Title" oor:type="xs:string">
+              <value xml:lang="en">Stop Translating (~S)</value>
+              <value xml:lang="zh-CN">停止当前翻译(~S)</value>
+            </prop>
+          </node>
+          <node oor:name="50_separator" oor:op="replace">
+            <prop oor:name="URL" oor:type="xs:string">
+              <value>private:separator</value>
+            </prop>
+          </node>
+          <node oor:name="60_settings" oor:op="replace">
+            <prop oor:name="URL" oor:type="xs:string">
+              <value>vnd.workbuddy.hovertranslate:show_settings</value>
+            </prop>
+            <prop oor:name="Title" oor:type="xs:string">
+              <value xml:lang="en">Settings... (~O)</value>
+              <value xml:lang="zh-CN">设置(~O)</value>
+            </prop>
+          </node>
+          <node oor:name="70_selftest" oor:op="replace">
+            <prop oor:name="URL" oor:type="xs:string">
+              <value>vnd.workbuddy.hovertranslate:run_selftest</value>
+            </prop>
+            <prop oor:name="Title" oor:type="xs:string">
+              <value xml:lang="en">Engine Self-test (~E)</value>
+              <value xml:lang="zh-CN">引擎自检(~E)</value>
+            </prop>
+          </node>
+          <node oor:name="80_about" oor:op="replace">
+            <prop oor:name="URL" oor:type="xs:string">
+              <value>vnd.workbuddy.hovertranslate:show_about</value>
+            </prop>
+            <prop oor:name="Title" oor:type="xs:string">
+              <value xml:lang="en">Help / About</value>
+              <value xml:lang="zh-CN">帮助 / 关于</value>
+            </prop>
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
+</oor:component-data>
